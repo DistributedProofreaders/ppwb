@@ -343,7 +343,9 @@ function ensure_utf8_file(string $filename): bool
 }
 
 /**
- * from https://stackoverflow.com/questions/2320608/php-stderr-after-exec
+    * from https://stackoverflow.com/questions/2320608/php-stderr-after-exec
+    * @param-out string|false $stdout
+    * @param-out string|false $stderr
  */
 function run_command(string $cmd, string|false|null &$stdout, string|false|null &$stderr): int
 {
