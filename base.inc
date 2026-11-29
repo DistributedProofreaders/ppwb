@@ -345,7 +345,7 @@ function ensure_utf8_file(string $filename): bool
 /**
  * from https://stackoverflow.com/questions/2320608/php-stderr-after-exec
  */
-function run_command(string $cmd, string|false &$stdout, string|false &$stderr): int
+function run_command(string $cmd, string|false|null &$stdout, string|false|null &$stderr): int
 {
     $proc = proc_open($cmd, [
         1 => ['pipe', 'w'],
